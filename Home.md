@@ -21,6 +21,10 @@ En auth0 hay varios tipos de clientes, clasificados en interactivos y no interac
 
 Para crear un cliente no interactivo haga click en create client y a continuación seleccione non interactive client
 
+![noninteractive](https://github.com/alejandroquintero/auth0_artwork/blob/master/images/nonInteractive.png)
+
+
+
 
 
 

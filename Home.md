@@ -9,3 +9,5 @@
 
 Para crear la cuenta con auth0 haga click [aqui](https://auth0.com)
 
+![dashboard](https://github.com/alejandroquintero/auth0_artwork/blob/master/images/dashboard.png)
+

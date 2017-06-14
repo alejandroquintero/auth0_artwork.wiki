@@ -11,7 +11,12 @@ Para crear la cuenta con auth0 haga click [aqui](https://auth0.com).
 
 ![dashboard](https://github.com/alejandroquintero/auth0_artwork/blob/master/images/dashboard.png)
 
-Una vez creada la cuenta vaya al dashboard, en el menu lateral izquierdo encontrá la opción client,
+Una vez creada la cuenta vaya al dashboard, en el menu lateral izquierdo encontrá la opción clients
+
+https://github.com/alejandroquintero/auth0_artwork/blob/master/images/clients.png
+
+En auth0  tiene varios tipos de clientes, clasificados en interactivos y no interactivos, los interactivos permiten que la authorización se haga a través del widget de auth0 con un token de autorización. Para los casos en los cuales se utilizan templates de login propios se hacen llamadas a la API de autenticación por intermedio de un cliente no interactivo.
+
 
 
 

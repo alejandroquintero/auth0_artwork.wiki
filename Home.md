@@ -23,6 +23,13 @@ Para crear un cliente no interactivo haga click en create client y a continuaci�
 
 ![noninteractive](https://github.com/alejandroquintero/auth0_artwork/blob/master/images/nonInteractive.png)
 
+Utilizaremos este cliente para hacer los llamados al api de autenticación. Para ver mas información del cliente que ha creado, haga click en el nombre del cliente.
+
+# Agregar extensión de autorización
+
+Dirijase al Dashboard y ubique la opción `Extensions` en la barra lateral izquierda. A continuación encontrará las APIs disponibles para extender las funcionalidades de auth0.
+
+
 
 
 

@@ -47,7 +47,17 @@ Lo primero que debemos hacer para crear los roles es crear un cliente interactiv
 Para esto repita el paso de creación de cliente no interactivo pero esta vez elija `Regular Web Application` 
 [ver](#crear-cliente-no-interactivo) 
 
-Ahora vuelva a la extensión de autorización y habilite la API para clientes no interactivos
+Ahora vuelva a la extensión de autorización y habilite la API para clientes no interactivos, haciendo clic en la opción que se despliega debajo del nombre de usuario en la esquina superior derecha.
+
+![enableApi](https://github.com/alejandroquintero/auth0_artwork/blob/master/images/enableApi.png)
+
+Al habilitar el API se crea automáticamente un cliente no interactivo `auth0-authz` que utilizaremos para las llamadas a esta extensión.
+
+Cree un role y asocielo a el cliente no interactivo. 
+
+
+
+
 
 
 

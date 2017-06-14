@@ -35,6 +35,11 @@ Elija la extension `Auth0 Extension`
 
 Esta extension nos permite administrar roles y permisos para los usuarios que se registren en nuestra aplicación
 
+## Crear grupo
+
+Entre a la extension de autorización  y seleccione **Groups** de la barra lateral 
+
+
 
 
 

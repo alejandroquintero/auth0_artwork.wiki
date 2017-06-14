@@ -75,6 +75,10 @@ Para asociar permisos a los roles  dirijase a la vista de roles y seleccione la 
 
 La información que la aplicación necesita para funcionar correctamente con los servicios de autenticación se encuentra en el archivo `auth0.properties`
 
+https://github.com/alejandroquintero/auth0_artwork/blob/master/images/auth0.png
+
+
+
 
 
 

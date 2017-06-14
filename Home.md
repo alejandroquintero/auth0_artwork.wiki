@@ -1,7 +1,15 @@
 # Tabla de Contenido
-* Crear cuenta auth0
-* Añadir extensión de autorización
-* Configuración de extensión de autorización
+* [Crear cuenta auth0](#crear-cuenta-auth0)
+* [Crear cliente no interactivo](#crear-cliente-no-interactivo)
+* [Agregar extensión de autorización](#agregar-extension-de-autorizacion)
+* [Crear grupo](#crear-grupo)
+* [Crear Roles](#crear-roles)
+* [Crear permisos](#crear-permisos)
+* [Asociar permisos a roles](#asociar-permisos-a-roles)
+* [Archivos de configuración  y credenciales](#archivos-de-configuración-y-credenciales) 
+* [Propiedades](#propiedades)
+* [Autorizar clientes para la extensión](#autorizar-clientes-para-la-extension)
+
 
 
 

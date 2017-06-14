@@ -88,6 +88,10 @@ Copie el **client id** y **client secret** y péguelos en **authenticationClient
 
 Regrese a `Clients` y haga clic en la aplicación `auth0-authz` (REGULAR WEB APPLICATION), copie el **client id** y **client secret** y péguelos en **clientId** y **secretKey** del archivo `auth0.properties`
 
+Por último entre a la extensión de autorización y copie la url de la extensión
+
+
+
 
 
 

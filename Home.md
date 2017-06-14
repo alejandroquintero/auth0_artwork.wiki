@@ -47,6 +47,9 @@ Lo primero que debemos hacer para crear los roles es crear un cliente interactiv
 Para esto repita el paso de creación de cliente no interactivo pero esta vez elija `Regular Web Application` 
 [ver](#crear-cliente-no-interactivo) 
 
+Ahora vuelva a la extensión de autorización y habilite la API para clientes no interactivos
+
+
 
 
 

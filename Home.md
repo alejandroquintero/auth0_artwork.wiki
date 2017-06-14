@@ -31,7 +31,7 @@ Dirijase al Dashboard y ubique la opción `Extensions` en la barra lateral izqui
 
 ![extensions](https://github.com/alejandroquintero/auth0_artwork/blob/master/images/extensions.png)
 
-Elija la extension `Authorization Extension` 
+Elija la extension `Auth0 Extension` 
 
 Esta extension nos permite administrar roles y permisos para los usuarios que se registren en nuestra aplicación
 

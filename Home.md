@@ -15,7 +15,7 @@ Una vez creada la cuenta vaya al dashboard, en el menu lateral izquierdo encontr
 
 https://github.com/alejandroquintero/auth0_artwork/blob/master/images/clients.png
 
-En auth0  tiene hay varios tipos de clientes, clasificados en interactivos y no interactivos, los interactivos permiten que la authorización se haga a través del widget de auth0 con un token de autorización. Para los casos en los cuales se utilizan templates de login propios se hacen llamadas a la API de autenticación por intermedio de un cliente no interactivo.
+En auth0 hay varios tipos de clientes, clasificados en interactivos y no interactivos, los interactivos permiten que la authorización se haga a través del widget de auth0 con un token de autorización. Para los casos en los cuales se utilizan templates de login propios se hacen llamadas a la API de autenticación por intermedio de un cliente no interactivo.
 
 
 

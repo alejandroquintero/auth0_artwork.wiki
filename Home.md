@@ -55,6 +55,11 @@ Al habilitar el API se crea automáticamente un cliente no interactivo `auth0-au
 
 Cree un role y asocielo a el cliente no interactivo. 
 
+![role](https://github.com/alejandroquintero/auth0_artwork/blob/master/images/role.png)
+
+
+
+
 
 
 

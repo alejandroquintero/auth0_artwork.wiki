@@ -88,7 +88,19 @@ Copie el **client id** y **client secret** y péguelos en **authenticationClient
 
 Regrese a `Clients` y haga clic en la aplicación `auth0-authz` (REGULAR WEB APPLICATION), copie el **client id** y **client secret** y péguelos en **clientId** y **secretKey** del archivo `auth0.properties`
 
-Por último entre a la extensión de autorización y copie la url de la extensión
+Por último entre a la extensión de autorización y copie la url de la extensión y péguela en el campo `authorizationExtension` del archivo `auth0.properties`
+
+![urlExtension](https://github.com/alejandroquintero/auth0_artwork/blob/master/images/urlExtension.png)
+
+## Autorizar clientes para la extensión
+
+Compruebe que el los dos clientes no interactivos tienen autorización para acceder a la extensión. Seleccione Apis en el dashboard y a continuación haga clic en `auth0-authorization-extension-api` y elija la pestaña `non interactive clients` verifique que los clientes que se conectan a la extensión están autorizados.
+
+
+
+
+
+
 
 
 

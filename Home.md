@@ -96,6 +96,10 @@ Por último entre a la extensión de autorización y copie la url de la extensi�
 
 Compruebe que el los dos clientes no interactivos tienen autorización para acceder a la extensión. Seleccione Apis en el dashboard y a continuación haga clic en `auth0-authorization-extension-api` y elija la pestaña `non interactive clients` verifique que los clientes que se conectan a la extensión están autorizados.
 
+![authApi](https://github.com/alejandroquintero/auth0_artwork/blob/master/images/authoApi.png)
+
+
+
 
 
 

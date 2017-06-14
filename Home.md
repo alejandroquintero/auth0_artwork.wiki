@@ -45,7 +45,7 @@ Entre a la extension de autorización  y seleccione **Groups** de la barra later
 
 Lo primero que debemos hacer para crear los roles es crear un cliente interactivo que se conecte con la extensión de autorización
 Para esto repita el paso de creación de cliente no interactivo pero esta vez elija `Regular Web Application` 
-[ver](Crear-cliente-no-interactivo) 
+[ver](#Crear-cliente-no-interactivo) 
 
 
 

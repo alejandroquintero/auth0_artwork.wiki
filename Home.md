@@ -25,7 +25,7 @@ Para crear un cliente no interactivo haga click en create client y a continuaci�
 
 Utilizaremos este cliente para hacer los llamados al api de autenticación. Para ver mas información del cliente que ha creado, haga click en el nombre del cliente.
 
-# Agregar extensión de autorización
+## Agregar extensión de autorización
 
 Dirijase al Dashboard y ubique la opción `Extensions` en la barra lateral izquierda. A continuación encontrará las APIs disponibles para extender las funcionalidades de auth0.
 
@@ -45,7 +45,7 @@ Entre a la extension de autorización  y seleccione **Groups** de la barra later
 
 Lo primero que debemos hacer para crear los roles es crear un cliente interactivo que se conecte con la extensión de autorización
 Para esto repita el paso de creación de cliente no interactivo pero esta vez elija `Regular Web Application` 
-[ver](#Crear-cliente-no-interactivo) 
+[ver](##crear-cliente-no-interactivo) 
 
 
 

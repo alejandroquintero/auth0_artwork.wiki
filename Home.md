@@ -57,6 +57,15 @@ Cree un role y asocielo a el cliente no interactivo.
 
 ![role](https://github.com/alejandroquintero/auth0_artwork/blob/master/images/role.png)
 
+## Crear permisos
+
+### Reglas para nombrar permisos
+
+* Los permisos se deben nombrar primero el método y luego el recurso separado por dos puntos sin espacios, deben ser en minúscula `read:artists`
+* El recurso debe nombrarse igual al recurso que haya creado, como por ejemplo para el recurso `/users` debe utilizar en el permiso `users` tambien `delete:users`
+* Los métodos permitidos para los permisos son `create,read,update,delete` 
+
+
 
 
 

@@ -67,9 +67,13 @@ Cree un role y asocielo a el cliente no interactivo.
 
 ## Asociar permisos a roles
 
-Para asociar permisos a los roles  dirijase a la vista de roles y seleccione la opción editar (lápiz pequeño en la tabla), podrá ver todos los permisos que ha creado. Puede activar los que desee para el rol actual haciendo clic sobre ellos
+Para asociar permisos a los roles  dirijase a la vista de roles y seleccione la opción editar (lápiz pequeño en la tabla), podrá ver todos los permisos que ha creado. Puede activar los que desee para el rol actual haciendo clic sobre ellos.
 
 ![asociarPermisos](https://github.com/alejandroquintero/auth0_artwork/blob/master/images/asociarPermisos.png)
+
+## Archivos de configuración  y credenciales 
+
+La información que la aplicación necesita para funcionar correctamente con los servicios de autenticación se encuentra en el archivo `auth0.properties`
 
 
 

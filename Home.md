@@ -29,6 +29,13 @@ Utilizaremos este cliente para hacer los llamados al api de autenticación. Para
 
 Dirijase al Dashboard y ubique la opción `Extensions` en la barra lateral izquierda. A continuación encontrará las APIs disponibles para extender las funcionalidades de auth0.
 
+![extensions](https://github.com/alejandroquintero/auth0_artwork/blob/master/images/extensions.png)
+
+Elija la extension `Authorization Extension` 
+
+Esta extension nos permite administrar roles y permisos para los usuarios que se registren en nuestra aplicación
+
+
 
 
 

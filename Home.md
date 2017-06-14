@@ -84,9 +84,13 @@ Para saber cual es el dominio de su cuenta dirijase al `dashboard` y haga click 
 
 ![credentialsNoi](https://github.com/alejandroquintero/auth0_artwork/blob/master/images/credentialsNoI.png)
 
-Copie el client id y client secret y péguelos en authenticationClientId y authenticationClientSecret del archivo `auth0.properties`
+Copie el **client id** y **client secret** y péguelos en **authenticationClientId** y **authenticationClientSecret** del archivo `auth0.properties`
 
-Regrese a clients y haga clic en la aplicación `auth0-authz` (REGULAR WEB APPLICATION), copie el client id y client secret y péguelos en clientId y secretKey dele archivo `auth0.properties`
+Regrese a `Clients` y haga clic en la aplicación `auth0-authz` (REGULAR WEB APPLICATION), copie el **client id** y **client secret** y péguelos en **clientId** y **secretKey** del archivo `auth0.properties`
+
+
+
+
 
 
 

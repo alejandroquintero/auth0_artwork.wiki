@@ -41,7 +41,9 @@ Dirijase al Dashboard y ubique la opción `Extensions` en la barra lateral izqui
 
 Elija la extension `Auth0 Extension` 
 
-Esta extension nos permite administrar roles y permisos para los usuarios que se registren en nuestra aplicación
+Esta extension nos permite administrar roles y permisos para los usuarios que se registren en nuestra aplicación, para almacenamiento elija `WebTask Storage`
+
+
 
 ## Crear grupo
 
@@ -51,15 +53,14 @@ Entre a la extension de autorización  y seleccione **Groups** de la barra later
 
 ## Crear Roles
 
-Lo primero que debemos hacer para crear los roles es crear un cliente interactivo que se conecte con la extensión de autorización.
-Para esto repita el paso de creación de cliente no interactivo pero esta vez elija `Regular Web Application` 
-[ver](#crear-cliente-no-interactivo) 
-
-Ahora vuelva a la extensión de autorización y habilite la API para clientes no interactivos, haciendo clic en la opción que se despliega debajo del nombre de usuario en la esquina superior derecha.
+Habilite la API para clientes no interactivos, haciendo clic en la opción que se despliega debajo del nombre de usuario en la esquina superior derecha.
 
 ![enableApi](https://github.com/alejandroquintero/auth0_artwork/blob/master/images/enableApi.png)
 
 Al habilitar el API se crea automáticamente un cliente no interactivo `auth0-authz` que utilizaremos para las llamadas a esta extensión.
+Para que el cliente no `auth0-authz` sea visible a la extensión debemos cambiarle el tipo de cliente para esto dirijase a
+
+
 
 Cree un role y asocielo a el cliente no interactivo. 
 

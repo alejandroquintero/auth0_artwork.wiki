@@ -122,7 +122,7 @@ repita este paso para managementApi
 
 ## Consideraciones
 
-Al hacer cambios en los roles o permisos debe volver a hacer clean and build en su aplicación ya que para que los cambios refresquen el cache
+Al hacer cambios en los roles o permisos debe volver a hacer clean and build en su aplicación  para refrescar el cache
 
 
 

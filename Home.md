@@ -43,7 +43,7 @@ Elija la extension `Auth0 Extension`
 
 Esta extension nos permite administrar roles y permisos para los usuarios que se registren en nuestra aplicación, para almacenamiento elija `WebTask Storage`
 
-
+![storage](https://github.com/alejandroquintero/auth0_artwork/blob/master/images/storage.png)
 
 ## Crear grupo
 
@@ -58,7 +58,8 @@ Habilite la API para clientes no interactivos, haciendo clic en la opción que s
 ![enableApi](https://github.com/alejandroquintero/auth0_artwork/blob/master/images/enableApi.png)
 
 Al habilitar el API se crea automáticamente un cliente no interactivo `auth0-authz` que utilizaremos para las llamadas a esta extensión.
-Para que el cliente no `auth0-authz` sea visible a la extensión debemos cambiarle el tipo de cliente para esto dirijase a
+Para que el cliente no `auth0-authz` sea visible a la extensión debemos cambiarle el tipo de cliente para esto dirijase a `Clients` en el dashboard. Haga click en el cliente y edite el tipo para que sea `Regular WebApplication` 
+
 
 
 

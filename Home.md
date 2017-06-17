@@ -60,11 +60,7 @@ Habilite la API para clientes no interactivos, haciendo clic en la opción que s
 Al habilitar el API se crea automáticamente un cliente no interactivo `auth0-authz` que utilizaremos para las llamadas a esta extensión.
 Para que el cliente no `auth0-authz` sea visible a la extensión debemos cambiarle el tipo de cliente para esto dirijase a `Clients` en el dashboard. Haga click en el cliente y edite el tipo para que sea `Regular WebApplication` 
 
-https://github.com/alejandroquintero/auth0_artwork/blob/master/images/webapp.png
-
-Cree un role y asocielo a el cliente no interactivo. 
-
-![role](https://github.com/alejandroquintero/auth0_artwork/blob/master/images/role.png)
+![webapp](https://github.com/alejandroquintero/auth0_artwork/blob/master/images/webapp.png)com/alejandroquintero/auth0_artwork/blob/master/images/role.png)
 
 ## Crear permisos
 

@@ -9,6 +9,7 @@
 * [Archivos de configuración  y credenciales](#archivos-de-configuración-y-credenciales) 
 * [Propiedades](#propiedades)
 * [Autorizar clientes para la extensión](#autorizar-clientes-para-la-extension)
+* [Consideraciones](#consideraciones) 
 
 
 

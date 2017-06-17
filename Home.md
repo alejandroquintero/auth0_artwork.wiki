@@ -109,6 +109,14 @@ Compruebe que el los dos clientes no interactivos tienen autorización para acce
 
 ![authApi](https://github.com/alejandroquintero/auth0_artwork/blob/master/images/authoApi.png)
 
+haciendo click en el `chevron` que se encuentra al lado del botón authorize podrá ver los scopes seleccione todos y guarde los cambios
+
+![scopes](https://github.com/alejandroquintero/auth0_artwork/blob/master/images/scopes.png)
+
+repita este paso para managementApi 
+
+
+
 
 
 

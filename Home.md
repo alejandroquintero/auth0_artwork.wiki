@@ -45,7 +45,7 @@ Esta extension nos permite administrar roles y permisos para los usuarios que se
 
 ## Crear grupo
 
-Entre a la extension de autorización  y seleccione **Groups** de la barra lateral 
+Entre a la extension de autorización  y seleccione **Groups** de la barra lateral. `El nombre que le de al grupo se utiliza para el campo groupName en el archivo auth0.properties` 
 
 ![groups](https://github.com/alejandroquintero/auth0_artwork/blob/master/images/groups.png)
 

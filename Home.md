@@ -55,7 +55,11 @@ Entre a la extension de autorización  y seleccione **Groups** de la barra later
 
 Habilite la API para clientes no interactivos, haciendo clic en la opción que se despliega debajo del nombre de usuario en la esquina superior derecha.
 
-![enableApi](https://github.com/alejandroquintero/auth0_artwork/blob/master/images/enableApi.png)![apiEnable](https://github.com/alejandroquintero/auth0_artwork/blob/master/images/apiEnable.png)
+![enableApi](https://github.com/alejandroquintero/auth0_artwork/blob/master/images/enableApi.png)
+
+Haga click en el boton para activar el acceso al API
+
+![apiEnable](https://github.com/alejandroquintero/auth0_artwork/blob/master/images/apiEnable.png)
 
 
 Al habilitar el API se crea automáticamente un cliente no interactivo `auth0-authz` que utilizaremos para las llamadas a esta extensión.
@@ -95,10 +99,11 @@ Copie el **client id** y **client secret** y péguelos en **authenticationClient
 Regrese a `Clients` y haga clic en la aplicación `auth0-authz` (REGULAR WEB APPLICATION), copie el **client id** y **client secret** y péguelos en **clientId** y **secretKey** del archivo `auth0.properties`
 
 Por último entre a la extensión de autorización y copie la url de la extensión y péguela en el campo `authorizationExtension` del archivo `auth0.properties`
+**recuerde copiar el nombre del grupo también**
 
 ![urlExtension](https://github.com/alejandroquintero/auth0_artwork/blob/master/images/urlExtension.png)
 
-## Autorizar clientes para la extensión
+## Autorizar clientes para la extensión y managementApi
 
 Compruebe que el los dos clientes no interactivos tienen autorización para acceder a la extensión. Seleccione Apis en el dashboard y a continuación haga clic en `auth0-authorization-extension-api` y elija la pestaña `non interactive clients` verifique que los clientes que se conectan a la extensión están autorizados.
 

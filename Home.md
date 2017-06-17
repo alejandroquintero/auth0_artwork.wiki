@@ -55,7 +55,8 @@ Entre a la extension de autorización  y seleccione **Groups** de la barra later
 
 Habilite la API para clientes no interactivos, haciendo clic en la opción que se despliega debajo del nombre de usuario en la esquina superior derecha.
 
-![enableApi](https://github.com/alejandroquintero/auth0_artwork/blob/master/images/enableApi.png)
+![enableApi](https://github.com/alejandroquintero/auth0_artwork/blob/master/images/enableApi.png)![apiEnable](https://github.com/alejandroquintero/auth0_artwork/blob/master/images/apiEnable.png)
+
 
 Al habilitar el API se crea automáticamente un cliente no interactivo `auth0-authz` que utilizaremos para las llamadas a esta extensión.
 Para que el cliente no `auth0-authz` sea visible a la extensión debemos cambiarle el tipo de cliente para esto dirijase a `Clients` en el dashboard. Haga click en el cliente y edite el tipo para que sea `Regular WebApplication` 

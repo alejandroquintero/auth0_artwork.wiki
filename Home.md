@@ -120,7 +120,8 @@ haciendo click en el `chevron` que se encuentra al lado del botón authorize pod
 
 repita este paso para managementApi 
 
-## Configurar la conexin
+## Configurar la conexión a base de datos para la cuenta auth0
+
 
 ## Consideraciones
 

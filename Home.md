@@ -120,6 +120,8 @@ haciendo click en el `chevron` que se encuentra al lado del botón authorize pod
 
 repita este paso para managementApi 
 
+## Configurar la conexin
+
 ## Consideraciones
 
 Al hacer cambios en los roles o permisos debe volver a hacer clean and build en su aplicación  para refrescar el cache

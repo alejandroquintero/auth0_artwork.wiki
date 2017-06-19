@@ -9,6 +9,7 @@
 * [Archivos de configuración  y credenciales](#archivos-de-configuración-y-credenciales) 
 * [Propiedades](#propiedades)
 * [Autorizar clientes para la extensión](#autorizar-clientes-para-la-extension)
+* [Configurar la conexión a base de datos para la cuenta auth0](#configurar-la-conexión-a-base-de-datos-para-la-cuenta-auth0)
 * [Consideraciones](#consideraciones) 
 
 
@@ -121,10 +122,10 @@ haciendo click en el `chevron` que se encuentra al lado del botón authorize pod
 repita este paso para managementApi 
 
 ## Configurar la conexión a base de datos para la cuenta auth0
-Dirijase a `Account Settings` y ubique `default Directory` agrege `Username-Password-Authentication` 
 
+Dirijase a `Account Settings` y ubique `default Directory` agrege `Username-Password-Authentication`
 
-
+ ![conexion](https://github.com/alejandroquintero/auth0_artwork/blob/master/images/conexion.png)
 
 ## Consideraciones
 

@@ -121,6 +121,9 @@ haciendo click en el `chevron` que se encuentra al lado del botón authorize pod
 repita este paso para managementApi 
 
 ## Configurar la conexión a base de datos para la cuenta auth0
+Dirijase a `Account Settings` y ubique `default Directory` agrege `Username-Password-Authentication` 
+
+
 
 
 ## Consideraciones

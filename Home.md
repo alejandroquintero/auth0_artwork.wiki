@@ -130,17 +130,21 @@ En esta pestaña se listan los clientes no interactivos que existen en la cuenta
 
 ![scopes](https://github.com/alejandroquintero/auth0_artwork/blob/master/images/scopes.png)
 
-repita este paso para managementApi 
+repita este paso para `auth0-authorization-extension-api`
+
+![authpi](https://github.com/alejandroquintero/auth0_artwork/blob/master/images/auapi.png)
+
 
 ## Configurar la conexión a base de datos para la cuenta auth0
 
-Dirijase a `Account Settings` y ubique `default Directory` agrege `Username-Password-Authentication`
+Dirijase a `Account Settings` y ubique `default Directory` , agrege `Username-Password-Authentication`
 
  ![conexion](https://github.com/alejandroquintero/auth0_artwork/blob/master/images/conexion.png)
 
 ## Consideraciones
 
-Al hacer cambios en los roles o permisos debe volver a hacer clean and build en su aplicación  para refrescar el cache
+* Al hacer cambios en los roles o permisos debe volver a hacer clean and build en su aplicación  para refrescar el cache
+* Cuando se tenga la excepción de expiración de token, cierre el navegador haga clean and build en el proyecto y corra la aplicación nuevamente.
 
 
 

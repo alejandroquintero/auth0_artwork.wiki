@@ -99,8 +99,8 @@ La información que la aplicación necesita para funcionar correctamente con los
 
 ### Propiedades
 
-Como se puede observar en la imagen anterior `https://alejandr0.auth0.com/` esta en las llamadas a los enpoints. 
-Para saber cual es el dominio de su cuenta dirijase al `dashboard` y haga click en el cliente no interactivo que  llamo **authentication** en los pasos anteriores.
+Como se puede observar en la imagen anterior `https://otroother14.auth0.com/` esta en las llamadas a los enpoints. 
+Para saber cual es el dominio de su cuenta dirijase al `dashboard` y haga click en el cliente no interactivo que  llamó **authentication** en los pasos anteriores.
 
 ![credentialsNoi](https://github.com/alejandroquintero/auth0_artwork/blob/master/images/authenticationSet.png)
 

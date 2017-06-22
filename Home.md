@@ -35,8 +35,11 @@ Para crear un cliente no interactivo haga click en create client y a continuaci�
 
 debe crear dos clientes no interactivos uno que debe llamar **authentication** y otro que se llame **management**
 
-ingrese al cliente que nombró como **authentication** y seleccione **Show advance settings** , dentro de advance settings seleccione **Auth0**, cambie la opción **JsonWebToken Signature Algorithm** para que sea HS256
-Utilizaremos este cliente para hacer los llamados al api de autenticación. Para ver mas información del cliente que ha creado, haga click en el nombre del cliente.
+Ingrese al cliente que nombró como **authentication** y seleccione **Show advance settings** localizado en la parte inferior de la página. Dentro de advance settings seleccione **Auth0**, cambie la opción **JsonWebToken Signature Algorithm** para que sea HS256
+
+![hs256](https://github.com/alejandroquintero/auth0_artwork/blob/master/images/hs256.png)
+
+
 
 ## Agregar extensión de autorización
 
@@ -66,8 +69,6 @@ Haga click en el boton para activar el acceso al API
 
 ![apiEnable](https://github.com/alejandroquintero/auth0_artwork/blob/master/images/apiEnable.png)
 
-
-Al habilitar el API se crea automáticamente un cliente no interactivo `auth0-authz` que utilizaremos para las llamadas a esta extensión.
 Para que el cliente no `auth0-authz` sea visible a la extensión debemos cambiarle el tipo de cliente para esto dirijase a `Clients` en el dashboard. Haga click en el cliente y edite el tipo para que sea `Regular WebApplication` 
 
 ![webapp](https://github.com/alejandroquintero/auth0_artwork/blob/master/images/webapp.png)
@@ -99,7 +100,7 @@ La información que la aplicación necesita para funcionar correctamente con los
 ### Propiedades
 
 Como se puede observar en la imagen anterior `https://alejandr0.auth0.com/` esta en las llamadas a los enpoints. 
-Para saber cual es el dominio de su cuenta dirijase al `dashboard` y haga click en el cliente no interactivo que usted creó en los pasos anteriores.
+Para saber cual es el dominio de su cuenta dirijase al `dashboard` y haga click cualquier cliente no interactivo que usted creó en los pasos anteriores.
 
 ![credentialsNoi](https://github.com/alejandroquintero/auth0_artwork/blob/master/images/credentialsNoI.png)
 

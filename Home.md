@@ -115,9 +115,14 @@ Por último entre a la extensión de autorización y copie la url de la extensi�
 
 ## Autorizar clientes para la extensión y managementApi
 
-Compruebe que el los dos clientes no interactivos tienen autorización para acceder a la extensión. Seleccione Apis en el dashboard y a continuación haga clic en `auth0-authorization-extension-api` y elija la pestaña `non interactive clients` verifique que los clientes que se conectan a la extensión están autorizados.
+Dirijase a la página de las apis haciendo click en la opción apis del  dashboard.
 
-![authApi](https://github.com/alejandroquintero/auth0_artwork/blob/master/images/authoApi.png)
+![apisman](https://github.com/alejandroquintero/auth0_artwork/blob/master/images/apisman.png)
+
+Como puede ver existen dos apis `Auth0 Management API` y `auth0-authorization-extension-api`, los clientes no interactivos `management` , `authentication` y `auth0-authz` deben ser autorizados para hacer los llamados a las APIS existentes.
+haga click en  `Auth0 Management API` y a continuación seleccione la pestaña `non interactive clients`
+
+
 
 haciendo click en el `chevron` que se encuentra al lado del botón authorize podrá ver los scopes seleccione todos y guarde los cambios
 

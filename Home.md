@@ -83,7 +83,7 @@ a continuación podrá asociar el cliente a la extensión
 
 * Los permisos se deben nombrar primero el método y luego el recurso separado por dos puntos sin espacios, deben ser en minúscula `read:artists`
 * El permiso debe nombrarse igual al recurso que haya creado, como por ejemplo para el recurso `/users` debe utilizar en el permiso `users` ... `delete:users`
-* Los métodos permitidos para los permisos son `create,read,update,delete` 
+* Los métodos permitidos para los permisos son `create, read, update y delete` 
 
 ## Asociar permisos a roles
 

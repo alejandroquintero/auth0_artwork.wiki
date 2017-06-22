@@ -122,9 +122,11 @@ Dirijase a la página de las apis haciendo click en la opción apis del  dashboa
 Como puede ver existen dos apis `Auth0 Management API` y `auth0-authorization-extension-api`, los clientes no interactivos `management` , `authentication` y `auth0-authz` deben ser autorizados para hacer los llamados a las APIS existentes.
 haga click en  `Auth0 Management API` y a continuación seleccione la pestaña `non interactive clients`
 
+![ni](https://github.com/alejandroquintero/auth0_artwork/blob/master/images/verAuth.png)
 
+En esta pestaña se listan los clientes no interactivos que existen en la cuenta, en la parte derecha se encuentra la opción `authorize` verifique que todos sus clientes estén autorizados para hacer llamados a `Auth0 Management API`
 
-haciendo click en el `chevron` que se encuentra al lado del botón authorize podrá ver los scopes seleccione todos y guarde los cambios
+Para cada cliente haga click en el `chevron` que se encuentra al lado del botón authorize. Podrá ver los scopes seleccione todos y guarde los cambios
 
 ![scopes](https://github.com/alejandroquintero/auth0_artwork/blob/master/images/scopes.png)
 

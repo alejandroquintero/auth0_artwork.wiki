@@ -102,6 +102,8 @@ La información que la aplicación necesita para funcionar correctamente con los
 Como se puede observar en la imagen anterior `https://alejandr0.auth0.com/` esta en las llamadas a los enpoints. 
 Para saber cual es el dominio de su cuenta dirijase al `dashboard` y haga click cualquier cliente no interactivo que usted creó en los pasos anteriores.
 
+![prop](https://github.com/alejandroquintero/auth0_artwork/blob/master/images/prop.png)
+
 ![credentialsNoi](https://github.com/alejandroquintero/auth0_artwork/blob/master/images/credentialsNoI.png)
 
 Copie el **client id** y **client secret** y péguelos en **authenticationClientId** y **authenticationClientSecret** del archivo `auth0.properties`

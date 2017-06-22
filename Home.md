@@ -95,14 +95,12 @@ Para asociar permisos a los roles  dirijase a la vista de roles y seleccione la 
 
 La información que la aplicación necesita para funcionar correctamente con los servicios de autenticación se encuentra en el archivo `auth0.properties`
 
-![properties](https://github.com/alejandroquintero/auth0_artwork/blob/master/images/auth0.png)
+![prop](https://github.com/alejandroquintero/auth0_artwork/blob/master/images/prop.png)
 
 ### Propiedades
 
 Como se puede observar en la imagen anterior `https://alejandr0.auth0.com/` esta en las llamadas a los enpoints. 
 Para saber cual es el dominio de su cuenta dirijase al `dashboard` y haga click cualquier cliente no interactivo que usted creó en los pasos anteriores.
-
-![prop](https://github.com/alejandroquintero/auth0_artwork/blob/master/images/prop.png)
 
 ![credentialsNoi](https://github.com/alejandroquintero/auth0_artwork/blob/master/images/credentialsNoI.png)
 

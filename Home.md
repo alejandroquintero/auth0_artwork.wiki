@@ -1,6 +1,6 @@
 # Tabla de Contenido
 * [Crear cuenta auth0](#crear-cuenta-auth0)
-* [Crear cliente no interactivo](#crear-cliente-no-interactivo)
+* [Crear cliente no interactivo](#crear-clientes-no-interactivos)
 * [Agregar extensión de autorización](#agregar-extension-de-autorizacion)
 * [Crear grupo](#crear-grupo)
 * [Crear Roles](#crear-roles)
@@ -27,12 +27,15 @@ Una vez creada la cuenta vaya al dashboard, en el menu lateral izquierdo encontr
 
 En auth0 hay varios tipos de clientes, clasificados en interactivos y no interactivos, los interactivos permiten que la authorización se haga a través del widget de auth0 con un token de autorización. Para los casos en los cuales se utilizan templates de login propios se hacen llamadas a la API de autenticación por intermedio de un cliente no interactivo.
 
-## Crear cliente no interactivo
+## Crear clientes no interactivos
 
 Para crear un cliente no interactivo haga click en create client y a continuación seleccione non interactive clients
 
-![noninteractive](https://github.com/alejandroquintero/auth0_artwork/blob/master/images/nonInteractive.png)
+![nointeractive](https://github.com/alejandroquintero/auth0_artwork/blob/master/images/authenticationClient.png)
 
+debe crear dos clientes no interactivos uno que debe llamar **authentication** y otro que se llame **management**
+
+ingrese al cliente que nombró como **authentication** y seleccione **Show advance settings** , dentro de advance settings seleccione **Auth0**, cambie la opción **JsonWebToken Signature Algorithm** para que sea HS256
 Utilizaremos este cliente para hacer los llamados al api de autenticación. Para ver mas información del cliente que ha creado, haga click en el nombre del cliente.
 
 ## Agregar extensión de autorización

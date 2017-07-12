@@ -9,6 +9,7 @@
 * [Archivos de configuración  y credenciales](#archivos-de-configuración-y-credenciales) 
 * [Propiedades](#propiedades)
 * [Autorizar clientes para la extensión](#autorizar-clientes-para-la-extension)
+* [Crear variable de entorno AUTH0_PROPERTIES](#crear-variable-de-entorno-auth0-properties)
 * [Configurar la conexión a base de datos para la cuenta auth0](#configurar-la-conexión-a-base-de-datos-para-la-cuenta-auth0)
 * [Consideraciones](#consideraciones) 
 
@@ -141,6 +142,13 @@ Repita este paso para `auth0-authorization-extension-api`
 Dirijase a `Account Settings` y ubique `default Directory` , agrege `Username-Password-Authentication`
 
  ![conexion](https://github.com/alejandroquintero/auth0_artwork/blob/master/images/conexion.png)
+
+## Crear variable de entorno auth0 properties
+
+Dirijase a inicio y escriba en el buscador "var", escoja la opción "crear variable de entorno", a continuación cree la variable AUTH0_PROPERTIES con la ruta al archivo `auth0.properties` que se encuentra en el package `co.edu.uniandes.csw.auth.properties`  
+
+
+
 
 ## Consideraciones
 

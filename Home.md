@@ -147,6 +147,7 @@ Dirijase a `Account Settings` y ubique `default Directory` , agrege `Username-Pa
 
 Dirijase a inicio y escriba en el buscador "var", escoja la opción "crear variable de entorno", a continuación cree la variable AUTH0_PROPERTIES con la ruta al archivo `auth0.properties` que se encuentra en el package `co.edu.uniandes.csw.auth.properties`  
 
+![props](https://github.com/alejandroquintero/auth0_artwork/blob/master/images/auth0prop.png)
 
 
 
